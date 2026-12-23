@@ -1,0 +1,296 @@
+[
+  {
+    "width": 1280,
+    "height": 800,
+    "rows": [
+      {
+        "id": "b2b-universal",
+        "width": 1280,
+        "overflow": 0,
+        "header": "B2B Universal · 建站 GEO",
+        "score": "改前 1/4 → 改后 3/4",
+        "verdict": "HOLD",
+        "leak": false,
+        "links": 0,
+        "tests": [
+          [
+            "P-09",
+            "BLOCK"
+          ]
+        ]
+      },
+      {
+        "id": "chipshow",
+        "width": 1280,
+        "overflow": 0,
+        "header": "Chipshow · 建站 GEO",
+        "score": "改前 1/4 → 改后 4/4",
+        "verdict": "PASS",
+        "leak": false,
+        "links": 4,
+        "tests": [
+          [
+            "P-01",
+            "BLOCK"
+          ],
+          [
+            "P-02",
+            "BLOCK"
+          ],
+          [
+            "P-03",
+            "BLOCK"
+          ],
+          [
+            "P-04",
+            "BLOCK"
+          ],
+          [
+            "P-05",
+            "BLOCK"
+          ],
+          [
+            "P-06",
+            "BLOCK"
+          ]
+        ]
+      },
+      {
+        "id": "hemao",
+        "width": 1280,
+        "overflow": 0,
+        "header": "HEMAO · 建站 GEO",
+        "score": "改前 1/4 → 改后 4/4",
+        "verdict": "PASS",
+        "leak": false,
+        "links": 1,
+        "tests": [
+          [
+            "P-07",
+            "BLOCK"
+          ],
+          [
+            "P-10",
+            "BLOCK"
+          ]
+        ]
+      },
+      {
+        "id": "zhufu-logistics",
+        "width": 1280,
+        "overflow": 0,
+        "header": "ZHUFU Logistics · 建站 GEO",
+        "score": "改前 1/4 → 改后 4/4",
+        "verdict": "PASS",
+        "leak": false,
+        "links": 2,
+        "tests": [
+          [
+            "P-08",
+            "BLOCK"
+          ],
+          [
+            "P-09",
+            "BLOCK"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "width": 1440,
+    "height": 900,
+    "rows": [
+      {
+        "id": "b2b-universal",
+        "width": 1440,
+        "overflow": 0,
+        "header": "B2B Universal · 建站 GEO",
+        "score": "改前 1/4 → 改后 3/4",
+        "verdict": "HOLD",
+        "leak": false,
+        "links": 0,
+        "tests": [
+          [
+            "P-09",
+            "BLOCK"
+          ]
+        ]
+      },
+      {
+        "id": "chipshow",
+        "width": 1440,
+        "overflow": 0,
+        "header": "Chipshow · 建站 GEO",
+        "score": "改前 1/4 → 改后 4/4",
+        "verdict": "PASS",
+        "leak": false,
+        "links": 4,
+        "tests": [
+          [
+            "P-01",
+            "BLOCK"
+          ],
+          [
+            "P-02",
+            "BLOCK"
+          ],
+          [
+            "P-03",
+            "BLOCK"
+          ],
+          [
+            "P-04",
+            "BLOCK"
+          ],
+          [
+            "P-05",
+            "BLOCK"
+          ],
+          [
+            "P-06",
+            "BLOCK"
+          ]
+        ]
+      },
+      {
+        "id": "hemao",
+        "width": 1440,
+        "overflow": 0,
+        "header": "HEMAO · 建站 GEO",
+        "score": "改前 1/4 → 改后 4/4",
+        "verdict": "PASS",
+        "leak": false,
+        "links": 1,
+        "tests": [
+          [
+            "P-07",
+            "BLOCK"
+          ],
+          [
+            "P-10",
+            "BLOCK"
+          ]
+        ]
+      },
+      {
+        "id": "zhufu-logistics",
+        "width": 1440,
+        "overflow": 0,
+        "header": "ZHUFU Logistics · 建站 GEO",
+        "score": "改前 1/4 → 改后 4/4",
+        "verdict": "PASS",
+        "leak": false,
+        "links": 2,
+        "tests": [
+          [
+            "P-08",
+            "BLOCK"
+          ],
+          [
+            "P-09",
+            "BLOCK"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "width": 390,
+    "height": 844,
+    "rows": [
+      {
+        "id": "b2b-universal",
+        "width": 390,
+        "overflow": 0,
+        "header": "B2B Universal · 建站 GEO",
+        "score": "改前 1/4 → 改后 3/4",
+        "verdict": "HOLD",
+        "leak": false,
+        "links": 0,
+        "tests": [
+          [
+            "P-09",
+            "BLOCK"
+          ]
+        ]
+      },
+      {
+        "id": "chipshow",
+        "width": 390,
+        "overflow": 0,
+        "header": "Chipshow · 建站 GEO",
+        "score": "改前 1/4 → 改后 4/4",
+        "verdict": "PASS",
+        "leak": false,
+        "links": 4,
+        "tests": [
+          [
+            "P-01",
+            "BLOCK"
+          ],
+          [
+            "P-02",
+            "BLOCK"
+          ],
+          [
+            "P-03",
+            "BLOCK"
+          ],
+          [
+            "P-04",
+            "BLOCK"
+          ],
+          [
+            "P-05",
+            "BLOCK"
+          ],
+          [
+            "P-06",
+            "BLOCK"
+          ]
+        ]
+      },
+      {
+        "id": "hemao",
+        "width": 390,
+        "overflow": 0,
+        "header": "HEMAO · 建站 GEO",
+        "score": "改前 1/4 → 改后 4/4",
+        "verdict": "PASS",
+        "leak": false,
+        "links": 1,
+        "tests": [
+          [
+            "P-07",
+            "BLOCK"
+          ],
+          [
+            "P-10",
+            "BLOCK"
+          ]
+        ]
+      },
+      {
+        "id": "zhufu-logistics",
+        "width": 390,
+        "overflow": 0,
+        "header": "ZHUFU Logistics · 建站 GEO",
+        "score": "改前 1/4 → 改后 4/4",
+        "verdict": "PASS",
+        "leak": false,
+        "links": 2,
+        "tests": [
+          [
+            "P-08",
+            "BLOCK"
+          ],
+          [
+            "P-09",
+            "BLOCK"
+          ]
+        ]
+      }
+    ]
+  }
+]

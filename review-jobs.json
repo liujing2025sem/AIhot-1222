@@ -1,0 +1,62 @@
+{
+  "schema": "editorial-peer-review/1",
+  "mode": "awaiting_external_review",
+  "generatedFrom": {
+    "Hash": "65B9557181B70CDD327D9F471279D36398E74EA7C81F9E92D3C0FC1420B572C4",
+    "name": "aihot-v6-studio-bundle.json"
+  },
+  "privacy": "公开资料和合成场景。不得输入客户原文、个人资料、账号、令牌和未公开的价格或内部经营数字。",
+  "jobs": [
+    {
+      "id": "public-evidence",
+      "purpose": "采编、公开来源与抓取可靠性",
+      "prompt": "请在 Carbon 任务模式独立审查一套 B2B 建站内容流程。官方产品页只有手册与下载链接，没有发布时间。另一份可打开的正式手册在修订表中给出文件版本，正文给出互斥参数。编辑需要判断可否称作新品、能否将手册号当固件版本、如何在网页与 Word 中让买家复核来源。请从买家、技术负责人和新闻编辑三种视角各给两个反例。再核对常见抓取失败、软错误页面、链接跳转和三个来源合成一稿的风险。每个问题给触发方式、用户看到的错误和验收办法。仅引用可打开的官方具体页面，无法核实处请标为待核，不需要登录或提交表单。",
+      "status": "NOT_SUBMITTED",
+      "returnFormat": {
+        "job": "public-evidence",
+        "reviewer": null,
+        "observedMode": null,
+        "submittedAt": null,
+        "receivedAt": null,
+        "sources": [],
+        "issues": [],
+        "proposedChecks": [],
+        "originalReply": null
+      }
+    },
+    {
+      "id": "journey-review",
+      "purpose": "买家旅程、界面和竞对实证",
+      "prompt": "请在 Carbon 任务模式独立研究三种英文 B2B 买家决策。第一种需要按尺寸和观看距离比较显示方案，第二种需要确认复合面料接缝试样的适用范围，第三种需要对照跨境海运报价包含的服务范围。每种只选两个公开可见的供应商或行业机构页面作为参照，给出直达来源、核验日期、页面原始日期或未知、支持结论的短摘录。分析手机首屏、证据可达性和询价入口。最后按买家角色给出三项五分钟内可复核的界面测试与最需要先改的两处。不得猜成交数据或保证报价时效，不发询盘。",
+      "status": "NOT_SUBMITTED",
+      "returnFormat": {
+        "job": "journey-review",
+        "reviewer": null,
+        "observedMode": null,
+        "submittedAt": null,
+        "receivedAt": null,
+        "sources": [],
+        "issues": [],
+        "proposedChecks": [],
+        "originalReply": null
+      }
+    },
+    {
+      "id": "search-quality",
+      "purpose": "AI 引用与搜索可发现性",
+      "prompt": "独立审查以采购问题为入口的 B2B 网站。解释自然提名、买家点名、引用链接和供应商入选的区别。对于相同域名多语言页面、同题多页、只有网址无品牌、答案缺失、跨期更换模型、Google 页面点击资源交叠、正文已改但结构信息还留旧值等情况，提出最少的记录字段和可证伪的复测条件。给五个真实官方说明的具体直链和短摘录，不把抓取许可等同于索引或引用，也不把 AI 引用宣称为成交因果。",
+      "status": "NOT_SUBMITTED",
+      "returnFormat": {
+        "job": "search-quality",
+        "reviewer": null,
+        "observedMode": null,
+        "submittedAt": null,
+        "receivedAt": null,
+        "sources": [],
+        "issues": [],
+        "proposedChecks": [],
+        "originalReply": null
+      }
+    }
+  ]
+}
