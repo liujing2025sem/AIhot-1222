@@ -3,13 +3,14 @@
   "environment": "Google AI Studio dev preview /admin/studio/v6",
   "mode": "OFFLINE_SANDBOX",
   "bundleSha256": "e5c5d5b1f1efb2c291f65d98351c9a49fdc8e5e114475895c47e5a4a4fff3ba8",
-  "htmlSha256": "af03666318b4e1304584fc32b3ace3075d6b19dbd1eeca2e029da35c2a122116",
+  "htmlSha256": "adb56d16f82272b2091173cfe808e3f6cbb506ff4c6f304f16ec1d71a0c93f7b",
   "consoleErrorCount": 0,
-  "executedWindow": "2026-12-24T00:21:00+08:00 .. 2026-12-24T00:25:00+08:00",
+  "executedWindow": "2026-12-23 18:39:06 UTC .. 2026-12-23 18:41:51 UTC",
   "notes": [
-    "新旧原件 SHA-256 以最终开发预览的 srcdoc 字节核对。",
-    "使用已抓取的证据，未触发实时抓取或调用真实评测服务。",
-    "自填反例和恢复原文成对记录。"
+    "此回执对应开发预览内嵌 HTML。已核对预览实际字节与主仓导出。",
+    "各行业只显示自己的问题与证据。通用包缺证据，保留待补状态。",
+    "桌面显示指标图，手机显示指标表。每个宽度操作 10 个不同编号的反例，跨包共 11 个入口。另临时输入 7 条无依据的声明，并验证恢复。",
+    "四个宽度实测时页面可用。编辑器后续返回登录页，未获取最终对话回件。未部署。"
   ],
   "viewports": [
     {
@@ -71,6 +72,10 @@
           "header": "Chipshow · 建站 GEO",
           "id": "chipshow",
           "inputChecks": [
+            [
+              "BLOCK",
+              "PASS"
+            ],
             [
               "BLOCK",
               "PASS"
@@ -268,7 +273,7 @@
           "width": 1213
         }
       ],
-      "sha256": "af03666318b4e1304584fc32b3ace3075d6b19dbd1eeca2e029da35c2a122116",
+      "sha256": "adb56d16f82272b2091173cfe808e3f6cbb506ff4c6f304f16ec1d71a0c93f7b",
       "standalone": true,
       "width": 1440
     },
@@ -346,6 +351,10 @@
             [
               "BLOCK",
               "PASS"
+            ],
+            [
+              "BLOCK",
+              "PASS"
             ]
           ],
           "leak": false,
@@ -528,7 +537,7 @@
           "width": 375
         }
       ],
-      "sha256": "af03666318b4e1304584fc32b3ace3075d6b19dbd1eeca2e029da35c2a122116",
+      "sha256": "adb56d16f82272b2091173cfe808e3f6cbb506ff4c6f304f16ec1d71a0c93f7b",
       "standalone": true,
       "width": 390
     },
@@ -606,6 +615,10 @@
             [
               "BLOCK",
               "PASS"
+            ],
+            [
+              "BLOCK",
+              "PASS"
             ]
           ],
           "leak": false,
@@ -788,7 +801,7 @@
           "width": 305
         }
       ],
-      "sha256": "af03666318b4e1304584fc32b3ace3075d6b19dbd1eeca2e029da35c2a122116",
+      "sha256": "adb56d16f82272b2091173cfe808e3f6cbb506ff4c6f304f16ec1d71a0c93f7b",
       "standalone": true,
       "width": 320
     },
@@ -866,6 +879,10 @@
             [
               "BLOCK",
               "PASS"
+            ],
+            [
+              "BLOCK",
+              "PASS"
             ]
           ],
           "leak": false,
@@ -1048,7 +1065,7 @@
           "width": 1053
         }
       ],
-      "sha256": "af03666318b4e1304584fc32b3ace3075d6b19dbd1eeca2e029da35c2a122116",
+      "sha256": "adb56d16f82272b2091173cfe808e3f6cbb506ff4c6f304f16ec1d71a0c93f7b",
       "standalone": true,
       "width": 1280
     }

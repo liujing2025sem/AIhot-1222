@@ -6,8 +6,8 @@
   "files": [
     {
       "path": "index.html",
-      "bytes": 211917,
-      "sha256": "af03666318b4e1304584fc32b3ace3075d6b19dbd1eeca2e029da35c2a122116"
+      "bytes": 212606,
+      "sha256": "adb56d16f82272b2091173cfe808e3f6cbb506ff4c6f304f16ec1d71a0c93f7b"
     },
     {
       "path": "aihot-v6-studio-bundle.json",
@@ -26,8 +26,8 @@
     },
     {
       "path": "review.json",
-      "bytes": 26629,
-      "sha256": "37b418c3208b99102d8149817f576fa43b5fe62b50f3a7359587b0f98f64e9fc"
+      "bytes": 27203,
+      "sha256": "ef824f94c6f7c780e61857f052fd440def82a66683b14d82c014eed627ec69ce"
     },
     {
       "path": "poison-receipts.json",
@@ -41,8 +41,8 @@
     },
     {
       "path": "00_A2A_INDEX.md",
-      "bytes": 2245,
-      "sha256": "316b80e354baedf30c224d4c113c4c7981603154986759ef7314952764aa7330"
+      "bytes": 2425,
+      "sha256": "09d368ccd3be36d64bc49b71515b49ec603c49ff21eed00561564af8e933c2ee"
     }
   ]
 }
