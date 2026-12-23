@@ -1,0 +1,24 @@
+{
+  "groups": [
+    { "key": "company", "name": "企业与供应链", "blurb": "显示屏、控制系统与关键器件厂商" },
+    { "key": "field", "name": "技术与应用", "blurb": "按具体器件与应用标签归集" },
+    { "key": "genre", "name": "选型与交付", "blurb": "采购问题、项目案例与安装维护" }
+  ],
+  "topics": [
+    { "slug": "chipshow", "name": "Chipshow / 齐普", "group": "company", "entityId": "chipshow", "definition": "齐普光电的 LED 显示产品、应用案例与公司动态。" },
+    { "slug": "novastar", "name": "NovaStar / 诺瓦星云", "group": "company", "entityId": "novastar", "definition": "诺瓦星云的显示控制系统、视频处理设备与产品更新。" },
+    { "slug": "nationstar", "name": "Nationstar / 国星光电", "group": "company", "entityId": "nationstar", "definition": "国星光电的 LED 封装器件、产品资料与公司动态。" },
+    { "slug": "kinglight", "name": "Kinglight / 晶台光电", "group": "company", "entityId": "kinglight", "definition": "晶台光电的 LED 封装产品、应用资料与公司动态。" },
+    { "slug": "macroblock", "name": "Macroblock / 聚积科技", "group": "company", "entityId": "macroblock", "definition": "聚积科技的 LED 驱动 IC、显示驱动技术与官方新闻。" },
+    { "slug": "meanwell", "name": "MEAN WELL / 明纬", "group": "company", "entityId": "meanwell", "aliases": ["MEANWELL", "明緯"], "definition": "明纬的 LED 显示供电产品、规格资料与产品更新。" },
+    { "slug": "daktronics", "name": "Daktronics / 达科", "group": "company", "entityId": "daktronics", "aliases": ["达科电子"], "definition": "达科电子的 LED 显示项目、体育与商业显示应用动态。" },
+    { "slug": "led-control", "name": "显示控制系统", "group": "field", "tags": ["LED控制系统"], "definition": "发送与接收、视频处理、显示控制软件及其配置。" },
+    { "slug": "led-packaging", "name": "LED 封装", "group": "field", "tags": ["LED封装"], "definition": "显示用 LED 器件与封装技术，关注规格、适用条件与可靠性。" },
+    { "slug": "led-driver", "name": "LED 驱动 IC", "group": "field", "tags": ["LED驱动IC"], "definition": "驱动芯片的型号、灰阶与刷新表现，以及驱动方案的适用条件。" },
+    { "slug": "led-power", "name": "LED 电源", "group": "field", "tags": ["LED电源"], "definition": "显示屏电源的型号、效率、带载条件与规格差异。" },
+    { "slug": "outdoor-led", "name": "户外 LED 显示", "group": "field", "tags": ["户外LED显示"], "definition": "户外广告、招牌与商显应用，关注亮度、能耗和环境条件。" },
+    { "slug": "led-procurement", "name": "采购与选型", "group": "genre", "tags": ["LED采购选型"], "definition": "LED 商显的规格对照、报价比较与选型问题。" },
+    { "slug": "led-projects", "name": "项目案例", "group": "genre", "tags": ["LED项目案例"], "definition": "有来源可核对的 LED 显示项目、应用场景与实施资料。" },
+    { "slug": "led-maintenance", "name": "安装与维护", "group": "genre", "tags": ["LED安装维护"], "definition": "LED 显示屏的安装、供配电、调试与后续维护方法。" }
+  ]
+}

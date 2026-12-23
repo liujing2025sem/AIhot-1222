@@ -1,0 +1,15 @@
+{
+  "name": "@aihot/contracts",
+  "private": true,
+  "type": "module",
+  "exports": {
+    ".": "./src/index.ts",
+    "./source-catalog": "./src/source-catalog.ts",
+    "./*": "./src/*.ts"
+  },
+  "dependencies": {
+    "@aihot/industry": "*",
+    "@aihot/site": "*",
+    "zod": "4.6.5"
+  }
+}

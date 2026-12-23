@@ -1,0 +1,586 @@
+{
+  "$comment": "LED 新装种子：6个已核日期新闻入口、4个版本基线入口和8个已读取XML的新闻搜索RSS启用；6个待补详情日期的新闻入口保持停用。版本目录首次导入只记基线。开关不覆盖目标机已有记录；依据见industry/README.md。",
+  "sources": [
+    {
+      "id": "web-macroblock-news",
+      "name": "Macroblock News",
+      "owner_entity_id": "macroblock",
+      "config": {
+        "url": "https://www.mblock.com.tw/en/news",
+        "parseMode": "html",
+        "itemSelector": "li.alldata .news_box",
+        "linkSelector": "a[href*=\"/en/news/detail/\"]",
+        "titleSelector": ".txt > p",
+        "allowUrlPrefixes": [
+          "https://www.mblock.com.tw/en/news/detail/"
+        ],
+        "acceptLanguage": "en",
+        "publishedAtUtcOffset": "+08:00",
+        "detail": {
+          "maxFetches": 8,
+          "titleSelector": ".news_title h5",
+          "publishedAtRegex": "\"datePublished\"\\s*:\\s*\"(\\d{4}-\\d{2}-\\d{2})\"",
+          "publishedAtAuthoritative": true
+        },
+        "_aihot": {
+          "initialBackfillLimit": 8,
+          "initialBackfillMonths": 6
+        }
+      },
+      "kind": "web_list",
+      "tier": "T1",
+      "participation_mode": "editorial",
+      "interval_minutes": 360,
+      "tags": [],
+      "site_fulltext": false,
+      "syndicate_fulltext": false,
+      "enabled": false
+    },
+    {
+      "id": "web-kinglight-news",
+      "name": "Kinglight News",
+      "owner_entity_id": "kinglight",
+      "config": {
+        "url": "https://en.kinglight.com/category/blog/news",
+        "parseMode": "html",
+        "itemSelector": "#news-page .top .right, #news-page .bottom > .list",
+        "linkSelector": "a[href*=\"/blog/\"]",
+        "titleSelector": "h2",
+        "publishedAtSelector": ".time",
+        "publishedAtUtcOffset": "+08:00",
+        "allowUrlPrefixes": [
+          "https://en.kinglight.com/blog/"
+        ],
+        "acceptLanguage": "en",
+        "detail": {
+          "maxFetches": 8,
+          "titleSelector": "h1.news-tit",
+          "titleAuthoritative": true,
+          "publishedAtSelector": "#newsshow > .top .tnh span",
+          "publishedAtAuthoritative": true
+        },
+        "_aihot": {
+          "initialBackfillLimit": 8,
+          "initialBackfillMonths": 6
+        }
+      },
+      "kind": "web_list",
+      "tier": "T1",
+      "participation_mode": "editorial",
+      "interval_minutes": 360,
+      "tags": [],
+      "site_fulltext": false,
+      "syndicate_fulltext": false,
+      "enabled": true
+    },
+    {
+      "id": "web-nationstar-product-news",
+      "name": "Nationstar Product News",
+      "owner_entity_id": "nationstar",
+      "config": {
+        "url": "https://www.nationstar.com/nationstar/channel/product_news",
+        "parseMode": "html",
+        "itemSelector": "ul.mar_list > li.item",
+        "linkSelector": ".info a.title",
+        "titleSelector": ".info a.title",
+        "publishedAtSelector": ".bot .tag:first-child",
+        "publishedAtUtcOffset": "+08:00",
+        "allowUrlPrefixes": [
+          "https://www.nationstar.com/nationstar/content/"
+        ],
+        "acceptLanguage": "en",
+        "detail": {
+          "maxFetches": 8,
+          "titleSelector": ".arc_content > h1.title",
+          "publishedAtSelector": ".arc_content > .tag > span:nth-child(2)"
+        },
+        "_aihot": {
+          "initialBackfillLimit": 8,
+          "initialBackfillMonths": 6
+        }
+      },
+      "kind": "web_list",
+      "tier": "T1",
+      "participation_mode": "editorial",
+      "interval_minutes": 360,
+      "tags": [],
+      "site_fulltext": false,
+      "syndicate_fulltext": false,
+      "enabled": true
+    },
+    {
+      "id": "web-meanwell-new-products",
+      "name": "MEAN WELL / 明纬新品",
+      "kind": "web_list",
+      "tier": "T1",
+      "participation_mode": "editorial",
+      "enabled": true,
+      "site_fulltext": false,
+      "syndicate_fulltext": false,
+      "interval_minutes": 720,
+      "tags": [],
+      "owner_entity_id": "meanwell",
+      "config": {
+        "url": "https://www.meanwell.com/news.aspx?c=1",
+        "parseMode": "html",
+        "acceptLanguage": "en",
+        "publishedAtUtcOffset": "+08:00",
+        "itemSelector": ".list-item:has(.txt:contains(\"LED Display\")), .list-item:has(.txt:contains(\"LED display\"))",
+        "linkSelector": "a",
+        "titleSelector": ".col.txt",
+        "publishedAtSelector": ".col.time",
+        "allowUrlPrefixes": [
+          "https://www.meanwell.com/newsInfo.aspx?c=1&"
+        ]
+      }
+    },
+    {
+      "id": "web-colorlight-news",
+      "owner_entity_id": "colorlight",
+      "name": "Colorlight / 卡莱特新闻",
+      "kind": "web_list",
+      "tier": "T1",
+      "participation_mode": "editorial",
+      "enabled": true,
+      "site_fulltext": false,
+      "syndicate_fulltext": false,
+      "interval_minutes": 720,
+      "tags": [],
+      "config": {
+        "url": "https://en.colorlightinside.com/news/all/",
+        "parseMode": "html",
+        "acceptLanguage": "en",
+        "publishedAtUtcOffset": "+08:00",
+        "itemSelector": ".News_swiper .swiper-slide, a[href^=\"/news/\"][href$=\".html\"]",
+        "linkSelector": "a",
+        "titleSelector": "h5, h3, h4",
+        "publishedAtSelector": ".data",
+        "allowUrlPrefixes": [
+          "https://en.colorlightinside.com/news/"
+        ],
+        "ingestNoiseFilter": {
+          "dropMarkersTitleOnly": [
+            "computing",
+            "算力"
+          ]
+        }
+      }
+    },
+    {
+      "id": "web-oaaa-news",
+      "owner_entity_id": "oaaa",
+      "name": "OAAA / 户外广告协会新闻",
+      "kind": "web_list",
+      "tier": "T1",
+      "participation_mode": "editorial",
+      "enabled": false,
+      "site_fulltext": false,
+      "syndicate_fulltext": false,
+      "interval_minutes": 720,
+      "tags": [],
+      "config": {
+        "url": "https://oaaa.org/news-and-events/",
+        "parseMode": "html",
+        "acceptLanguage": "en",
+        "publishedAtUtcOffset": "-04:00",
+        "itemSelector": "article.card-image:has([meta-term-slug=\"news-and-press-releases\"])",
+        "linkSelector": ".card-image__title a",
+        "titleSelector": ".card-image__title a",
+        "allowUrlPrefixes": [
+          "https://oaaa.org/news/"
+        ],
+        "detail": {
+          "maxFetches": 2
+        }
+      }
+    },
+    {
+      "id": "web-chipone-news",
+      "owner_entity_id": "chipone",
+      "name": "Chipone / 集创北方新闻",
+      "kind": "web_list",
+      "tier": "T1",
+      "participation_mode": "editorial",
+      "enabled": false,
+      "site_fulltext": false,
+      "syndicate_fulltext": false,
+      "interval_minutes": 720,
+      "tags": [],
+      "config": {
+        "url": "https://www.chiponeic.com/",
+        "parseMode": "html",
+        "acceptLanguage": "zh-CN",
+        "publishedAtUtcOffset": "+08:00",
+        "itemSelector": "li:has(> a[href^=\"/qydt/\"])",
+        "linkSelector": "a[href^=\"/qydt/\"]",
+        "titleSelector": "h2",
+        "allowUrlPrefixes": [
+          "https://www.chiponeic.com/qydt/"
+        ],
+        "detail": {
+          "maxFetches": 2
+        }
+      }
+    },
+    {
+      "id": "web-czcl-news",
+      "owner_entity_id": "czcl",
+      "name": "CZCL / 创联公司新闻",
+      "kind": "web_list",
+      "tier": "T1",
+      "participation_mode": "editorial",
+      "enabled": false,
+      "site_fulltext": false,
+      "syndicate_fulltext": false,
+      "interval_minutes": 720,
+      "tags": [],
+      "config": {
+        "url": "https://www.cl-power.com/newslist/11.html",
+        "parseMode": "html",
+        "acceptLanguage": "zh-CN",
+        "publishedAtUtcOffset": "+08:00",
+        "itemSelector": ".p_loopitem:has(.s_title a[href^=\"/newsdetail/\"])",
+        "linkSelector": ".s_title a",
+        "titleSelector": ".s_title a",
+        "allowUrlPrefixes": [
+          "https://www.cl-power.com/newsdetail/"
+        ],
+        "detail": {
+          "maxFetches": 2,
+          "publishedAtSelector": ".e_timeFormat-63",
+          "publishedAtAuthoritative": true
+        }
+      }
+    },
+    {
+      "id": "web-g-energy-news",
+      "owner_entity_id": "g-energy",
+      "name": "G-energy / 巨能伟业资讯",
+      "kind": "web_list",
+      "tier": "T1",
+      "participation_mode": "editorial",
+      "enabled": false,
+      "site_fulltext": false,
+      "syndicate_fulltext": false,
+      "interval_minutes": 720,
+      "tags": [],
+      "config": {
+        "url": "https://www.g-energy.cn/article/new.html",
+        "parseMode": "html",
+        "acceptLanguage": "zh-CN",
+        "publishedAtUtcOffset": "+08:00",
+        "itemSelector": ".news_f1",
+        "linkSelector": "h2 a",
+        "titleSelector": "h2 a",
+        "allowUrlPrefixes": [
+          "https://www.g-energy.cn/article/detail/"
+        ],
+        "detail": {
+          "maxFetches": 2
+        },
+        "ingestNoiseFilter": {
+          "dropMarkersTitleOnly": [
+            "食堂",
+            "迎新年会",
+            "招聘"
+          ]
+        }
+      }
+    },
+    {
+      "id": "web-huidu-news",
+      "owner_entity_id": "huidu",
+      "name": "Huidu / 灰度新闻",
+      "kind": "web_list",
+      "tier": "T1",
+      "participation_mode": "editorial",
+      "enabled": true,
+      "site_fulltext": false,
+      "syndicate_fulltext": false,
+      "interval_minutes": 720,
+      "tags": [],
+      "config": {
+        "url": "https://www.huidu.cn/CnNews/",
+        "parseMode": "html",
+        "acceptLanguage": "zh-CN",
+        "publishedAtUtcOffset": "+08:00",
+        "itemSelector": "li:has(a[href^=\"/CnNews/\"][href$=\".html\"])",
+        "linkSelector": "a[href^=\"/CnNews/\"][href$=\".html\"]",
+        "titleSelector": ".name",
+        "publishedAtSelector": ".time",
+        "allowUrlPrefixes": [
+          "https://www.huidu.cn/CnNews/"
+        ]
+      }
+    },
+    {
+      "id": "web-huidu-hdplayer",
+      "owner_entity_id": "huidu",
+      "name": "Huidu / HDPlayer软件版本",
+      "kind": "web_list",
+      "tier": "T1",
+      "participation_mode": "editorial",
+      "enabled": true,
+      "site_fulltext": false,
+      "syndicate_fulltext": false,
+      "interval_minutes": 720,
+      "tags": [],
+      "config": {
+        "url": "https://www.huidu.cn/CnDownload/",
+        "parseMode": "html",
+        "acceptLanguage": "zh-CN",
+        "publishedAtUtcOffset": "+08:00",
+        "itemSelector": ".lbox:has(a[href^=\"https://cdn1.huidu.cn/\"][href*=\"HDPlayer\"])",
+        "linkSelector": "a[href^=\"https://cdn1.huidu.cn/\"]",
+        "titleSelector": ".name",
+        "allowUrlPrefixes": [
+          "https://cdn1.huidu.cn/huidu.cn/HDPlayer"
+        ]
+      }
+    },
+    {
+      "id": "web-colorlight-software",
+      "owner_entity_id": "colorlight",
+      "name": "Colorlight / 控制软件版本",
+      "kind": "web_list",
+      "tier": "T1",
+      "participation_mode": "editorial",
+      "enabled": true,
+      "site_fulltext": false,
+      "syndicate_fulltext": false,
+      "interval_minutes": 720,
+      "tags": [],
+      "config": {
+        "url": "https://en.colorlightinside.com/service/download/?cat=242",
+        "parseMode": "html",
+        "acceptLanguage": "en",
+        "publishedAtUtcOffset": "+08:00",
+        "itemSelector": ".con1 .box:has(a.left[href^=\"/dow_beforb/\"])",
+        "linkSelector": "a.left",
+        "titleSelector": "h5",
+        "allowUrlPrefixes": [
+          "https://en.colorlightinside.com/dow_beforb/"
+        ]
+      }
+    },
+    {
+      "id": "web-novastar-news",
+      "name": "NovaStar / 诺瓦新闻",
+      "kind": "web_list",
+      "tier": "T1",
+      "participation_mode": "editorial",
+      "enabled": false,
+      "site_fulltext": false,
+      "syndicate_fulltext": false,
+      "interval_minutes": 720,
+      "tags": [],
+      "owner_entity_id": "novastar",
+      "config": {
+        "url": "https://www.novastar.tech/content/content.html?catid=19",
+        "parseMode": "html",
+        "acceptLanguage": "en",
+        "publishedAtUtcOffset": "+08:00",
+        "itemSelector": "a.news_card2",
+        "titleSelector": ".news_card_text21",
+        "allowUrlPrefixes": [
+          "https://www.novastar.tech/content/detail.html"
+        ]
+      }
+    },
+    {
+      "id": "rss-ledinside-news",
+      "owner_entity_id": "ledinside",
+      "name": "LEDinside / TrendForce新闻",
+      "kind": "rss",
+      "tier": "T2",
+      "participation_mode": "editorial",
+      "enabled": true,
+      "site_fulltext": false,
+      "syndicate_fulltext": false,
+      "interval_minutes": 720,
+      "tags": [],
+      "config": {
+        "feedUrl": "https://www.ledinside.com/rss.xml",
+        "acceptLanguage": "en"
+      }
+    },
+    {
+      "id": "web-colorlight-ledvision",
+      "owner_entity_id": "colorlight",
+      "name": "Colorlight / LEDVISION版本（停产软件）",
+      "kind": "web_list",
+      "tier": "T1",
+      "participation_mode": "editorial",
+      "enabled": true,
+      "site_fulltext": false,
+      "syndicate_fulltext": false,
+      "interval_minutes": 720,
+      "tags": [],
+      "config": {
+        "url": "https://en.colorlightinside.com/service/download/?cat=3559",
+        "parseMode": "html",
+        "acceptLanguage": "en",
+        "publishedAtUtcOffset": "+08:00",
+        "itemSelector": ".con1 .box:has(a.left[href^=\"/dow_beforb/\"])",
+        "linkSelector": "a.left",
+        "titleSelector": "h5",
+        "allowUrlPrefixes": [
+          "https://en.colorlightinside.com/dow_beforb/"
+        ]
+      }
+    },
+    {
+      "id": "web-colorlight-firmware",
+      "owner_entity_id": "colorlight",
+      "name": "Colorlight / 控制器固件",
+      "kind": "web_list",
+      "tier": "T1",
+      "participation_mode": "editorial",
+      "enabled": true,
+      "site_fulltext": false,
+      "syndicate_fulltext": false,
+      "interval_minutes": 720,
+      "tags": [],
+      "config": {
+        "url": "https://en.colorlightinside.com/service/download/?cat=62",
+        "parseMode": "html",
+        "acceptLanguage": "en",
+        "publishedAtUtcOffset": "+08:00",
+        "itemSelector": ".con1 .box:has(a.left[href^=\"/dow_beforb/\"])",
+        "linkSelector": "a.left",
+        "titleSelector": "h5",
+        "allowUrlPrefixes": [
+          "https://en.colorlightinside.com/dow_beforb/"
+        ]
+      }
+    },
+    {
+      "id": "rss-led-search-components",
+      "name": "Google News search / LED Components & ICs",
+      "kind": "rss",
+      "tier": "T2",
+      "participation_mode": "editorial",
+      "enabled": true,
+      "site_fulltext": false,
+      "syndicate_fulltext": false,
+      "interval_minutes": 720,
+      "tags": [],
+      "config": {
+        "feedUrl": "https://news.google.com/rss/search?q=%22LED+display%22+%28%22driver+IC%22+OR+%22LED+packaging%22+OR+%22chip-on-board%22%29+when%3A30d&hl=en-US&gl=US&ceid=US%3Aen",
+        "acceptLanguage": "en"
+      }
+    },
+    {
+      "id": "rss-led-search-micro-led",
+      "name": "Google News search / MicroLED Manufacturing",
+      "kind": "rss",
+      "tier": "T2",
+      "participation_mode": "editorial",
+      "enabled": true,
+      "site_fulltext": false,
+      "syndicate_fulltext": false,
+      "interval_minutes": 720,
+      "tags": [],
+      "config": {
+        "feedUrl": "https://news.google.com/rss/search?q=%22MicroLED%22+%28%22mass+transfer%22+OR+backplane+OR+packaging%29+when%3A30d&hl=en-US&gl=US&ceid=US%3Aen",
+        "acceptLanguage": "en"
+      }
+    },
+    {
+      "id": "rss-led-search-control",
+      "name": "Google News search / LED Control & Software",
+      "kind": "rss",
+      "tier": "T2",
+      "participation_mode": "editorial",
+      "enabled": true,
+      "site_fulltext": false,
+      "syndicate_fulltext": false,
+      "interval_minutes": 720,
+      "tags": [],
+      "config": {
+        "feedUrl": "https://news.google.com/rss/search?q=%22LED+display%22+%28controller+OR+processor+OR+firmware%29+when%3A30d&hl=en-US&gl=US&ceid=US%3Aen",
+        "acceptLanguage": "en"
+      }
+    },
+    {
+      "id": "rss-led-search-projects",
+      "name": "Google News search / LED Displays & Projects",
+      "kind": "rss",
+      "tier": "T2",
+      "participation_mode": "editorial",
+      "enabled": true,
+      "site_fulltext": false,
+      "syndicate_fulltext": false,
+      "interval_minutes": 720,
+      "tags": [],
+      "config": {
+        "feedUrl": "https://news.google.com/rss/search?q=%22LED+display%22+%28installation+OR+stadium+OR+%22video+wall%22%29+when%3A30d&hl=en-US&gl=US&ceid=US%3Aen",
+        "acceptLanguage": "en"
+      }
+    },
+    {
+      "id": "rss-led-search-virtual-production",
+      "name": "Google News search / Virtual Production LED",
+      "kind": "rss",
+      "tier": "T2",
+      "participation_mode": "editorial",
+      "enabled": true,
+      "site_fulltext": false,
+      "syndicate_fulltext": false,
+      "interval_minutes": 720,
+      "tags": [],
+      "config": {
+        "feedUrl": "https://news.google.com/rss/search?q=%22LED+wall%22+%28%22virtual+production%22+OR+%22XR+stage%22%29+when%3A30d&hl=en-US&gl=US&ceid=US%3Aen",
+        "acceptLanguage": "en"
+      }
+    },
+    {
+      "id": "rss-led-search-dooh",
+      "name": "Google News search / Market & DOOH",
+      "kind": "rss",
+      "tier": "T2",
+      "participation_mode": "editorial",
+      "enabled": true,
+      "site_fulltext": false,
+      "syndicate_fulltext": false,
+      "interval_minutes": 720,
+      "tags": [],
+      "config": {
+        "feedUrl": "https://news.google.com/rss/search?q=%22digital+out+of+home%22+%28billboard+OR+DOOH%29+when%3A30d&hl=en-US&gl=US&ceid=US%3Aen",
+        "acceptLanguage": "en"
+      }
+    },
+    {
+      "id": "rss-led-search-consumer",
+      "name": "Google News search / Consumer Mini LED",
+      "kind": "rss",
+      "tier": "T2",
+      "participation_mode": "editorial",
+      "enabled": true,
+      "site_fulltext": false,
+      "syndicate_fulltext": false,
+      "interval_minutes": 720,
+      "tags": [],
+      "config": {
+        "feedUrl": "https://news.google.com/rss/search?q=%22Mini+LED%22+%28TV+OR+monitor+OR+laptop%29+when%3A30d&hl=en-US&gl=US&ceid=US%3Aen",
+        "acceptLanguage": "en"
+      }
+    },
+    {
+      "id": "rss-led-search-near-eye",
+      "name": "Google News search / Near-eye Displays",
+      "kind": "rss",
+      "tier": "T2",
+      "participation_mode": "editorial",
+      "enabled": true,
+      "site_fulltext": false,
+      "syndicate_fulltext": false,
+      "interval_minutes": 720,
+      "tags": [],
+      "config": {
+        "feedUrl": "https://news.google.com/rss/search?q=%28microLED+OR+%22micro+OLED%22%29+%28%22AR+glasses%22+OR+%22near-eye%22%29+when%3A30d&hl=en-US&gl=US&ceid=US%3Aen",
+        "acceptLanguage": "en"
+      }
+    }
+  ]
+}

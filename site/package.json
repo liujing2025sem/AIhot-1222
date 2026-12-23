@@ -1,0 +1,21 @@
+{
+  "name": "@aihot/site",
+  "private": true,
+  "type": "module",
+  "sideEffects": false,
+  "exports": {
+    ".": "./site.ts",
+    "./models": "./models.ts",
+    "./editorial": "./editorial.ts",
+    "./editorial-sources": "./editorial-sources.ts",
+    "./editorial-ownership": "./editorial-ownership.ts",
+    "./modules": "./modules/index.ts",
+    "./modules/server": "./modules/server.ts",
+    "./modules/web": "./modules/web.ts",
+    "./pages/*": "./pages/*",
+    "./brand/*": "./brand/*"
+  },
+  "peerDependencies": {
+    "react-router": "8.4.0"
+  }
+}
