@@ -9,16 +9,16 @@
     "zhufu-logistics"
   ],
   "packHashes": {
-    "b2b-universal": "76684844658065e0eb2136b9b697346581920f5abe95b8326a5faa9876581e9f",
-    "chipshow": "c1c7ab0513a3698c3b8a86d226d1f61a2aeab1e12d08fdffb15e4eeab1d5fba6",
-    "hemao": "cf229bd0e320a54d1b9840b894724b1513e5cfd5e6e0e6aa38af20720aa76283",
-    "zhufu-logistics": "2593a857c4dfcc7ba124ac5241a2da8100e8d49863ce34597b85545f1d1ccefa"
+    "b2b-universal": "5595cfa6a995dd31fea526130d714f6107096b76b7b5fda43ea1bb5b0d480f12",
+    "chipshow": "6222a375adb6d2e2ca0c6f973e99a46fbf64612aa8f0ece0cf2df15ef17644ee",
+    "hemao": "21875e9405713e14ef05a8a2ca596d39b6035840f94ed7f129b045740f4e000a",
+    "zhufu-logistics": "1295502eb9d86e0b728a4a40b626db4ab366a1b6219261257650349bea92e5bf"
   },
-  "bundleSha256": "63c921a91aa6e63a0edf1363aa823be957bb4f51a65b4b5b64eca900da9b2e5b",
+  "bundleSha256": "e5c5d5b1f1efb2c291f65d98351c9a49fdc8e5e114475895c47e5a4a4fff3ba8",
   "packs": {
     "b2b-universal": {
       "packId": "b2b-universal",
-      "sourceSha256": "76684844658065e0eb2136b9b697346581920f5abe95b8326a5faa9876581e9f",
+      "sourceSha256": "5595cfa6a995dd31fea526130d714f6107096b76b7b5fda43ea1bb5b0d480f12",
       "displayName": "通用 B2B 建站 GEO 基线包（Playbook L0–L3 × Innflows 四中心）",
       "brandName": "B2B Universal",
       "industryLabel": "通用 B2B 工业制造与跨境贸易",
@@ -117,7 +117,7 @@
       ],
       "zeroPiiRequired": true,
       "internalBrandLeakPattern": {
-        "source": "\\b(?:aihot|chipshow|chipshowledusa|c-?slim|c-?max|unishine|novastar|nationstar|hemao|zhufu)\\b|齐普|国星|诺瓦|禾茂|祝福物流",
+        "source": "\\b(?:aihot|chipshow|chipshowledusa|c-?slim|c-?max|unishine|unishineled|novastar|nationstar|hemao|hemaotextiles|zhufu|zhufulogistics|zfgjwl)\\b|齐普|国星|诺瓦|禾茂|祝福物流",
         "flags": "i"
       },
       "registeredCmsQueryKeys": {},
@@ -191,7 +191,7 @@
     },
     "chipshow": {
       "packId": "chipshow",
-      "sourceSha256": "c1c7ab0513a3698c3b8a86d226d1f61a2aeab1e12d08fdffb15e4eeab1d5fba6",
+      "sourceSha256": "6222a375adb6d2e2ca0c6f973e99a46fbf64612aa8f0ece0cf2df15ef17644ee",
       "displayName": "Chipshow 齐普光电 · 商用 LED 商显 GEO 采编包",
       "brandName": "Chipshow",
       "industryLabel": "商用 LED 商显",
@@ -346,8 +346,8 @@
           "severity": "BLOCK",
           "pattern": "\\b(?:COEX\\s+VMP\\s+2\\.6|MX40\\s+Pro\\s+(?:firmware\\s+)?V?2\\.6)\\b",
           "flags": "i",
-          "reasonZh": "官方诺瓦星云下载页与手册当前公开版本为 V1.5.0/V1.5.1，不存在 V2.6 版本。",
-          "rewriteSuggestionZh": "回退核对官方产品页与 V1.5.0/V1.5.1 手册，标注准确文档版本与修订日期。",
+          "reasonZh": "本批产品页和手册未证实稿件中的 2.6 版本号。",
+          "rewriteSuggestionZh": "请核对对应型号的固件发布记录。手册修订号和固件版本须分开标注，证据不足时撤下该版本号。",
           "appliesTo": [
             "all"
           ]
@@ -367,7 +367,7 @@
       ],
       "zeroPiiRequired": true,
       "internalBrandLeakPattern": {
-        "source": "\\b(?:aihot|unishine|unishineled|hemao)\\b|禾茂",
+        "source": "\\b(?:aihot|unishine|unishineled|hemao|hemaotextiles|zhufu|zhufulogistics|zfgjwl)\\b|禾茂|祝福物流",
         "flags": "i"
       },
       "registeredCmsQueryKeys": {
@@ -431,6 +431,7 @@
           "http_status": 200,
           "content_sha256": "592444fbce1d783eb1f15d9e1998df649fe8cbd6d5c9a7123b0cdab6b6ea0569",
           "anchor_quote": "When low latency is enabled, the sync source cannot be set to Genlock.",
+          "evidence_scope": "This manual describes the low latency and Genlock settings. It does not identify the firmware installed on a particular controller.",
           "topic_tags": [
             "control-software",
             "COEX",
@@ -448,6 +449,7 @@
           "http_status": 200,
           "content_sha256": "a1d1daf144e731e8fa9ae930a14653350585afb5f209f094e2f36522e0b1b7f4",
           "anchor_quote": "MX40 Pro V1.5.1 Specification V1.5.0 User Manual V1.5.0 Firmware 1.5.0",
+          "evidence_scope": "The download list identifies the files available for this model. Confirm the installed firmware before choosing an update.",
           "topic_tags": [
             "control-software",
             "COEX",
@@ -465,6 +467,7 @@
           "http_status": 200,
           "content_sha256": "08e5b45b690f56871c1664ec78211fb8246b08d6d428a63c348ded312fd5e8e7",
           "anchor_quote": "图中显示的是国星光电可实现量产的最小器件MIP0404",
+          "evidence_scope": "This announcement describes component production at the time of publication. Check current availability and the module design separately.",
           "topic_tags": [
             "components-ics",
             "MiP",
@@ -482,6 +485,7 @@
           "http_status": 200,
           "content_sha256": "813b3be13a7e0e4fcd27c44411c06c5ced9cc7972cff1c6cc0234346d301895f",
           "anchor_quote": "The picture shows NATIONSTAR's mass-producible smallest device, the MIP0404",
+          "evidence_scope": "This article documents the component shown at the event. It does not establish the specifications of a finished display.",
           "topic_tags": [
             "components-ics",
             "MiP",
@@ -553,7 +557,7 @@
     },
     "hemao": {
       "packId": "hemao",
-      "sourceSha256": "cf229bd0e320a54d1b9840b894724b1513e5cfd5e6e0e6aa38af20720aa76283",
+      "sourceSha256": "21875e9405713e14ef05a8a2ca596d39b6035840f94ed7f129b045740f4e000a",
       "displayName": "禾茂塑胶 HEMAO · 涂层与复合技术纺织品建站 GEO 预部署包",
       "brandName": "HEMAO",
       "industryLabel": "涂层与复合技术纺织品（TPU/PVC）",
@@ -720,7 +724,7 @@
       ],
       "zeroPiiRequired": true,
       "internalBrandLeakPattern": {
-        "source": "\\b(?:aihot|chipshow|chipshowledusa|c-?slim|c-?max|unishine|novastar|nationstar|zhufu)\\b|齐普|国星|诺瓦|祝福物流",
+        "source": "\\b(?:aihot|chipshow|chipshowledusa|c-?slim|c-?max|unishine|unishineled|novastar|nationstar|zhufu|zhufulogistics|zfgjwl)\\b|齐普|国星|诺瓦|祝福物流",
         "flags": "i"
       },
       "registeredCmsQueryKeys": {},
@@ -801,6 +805,7 @@
           "http_status": 200,
           "content_sha256": "6a95e58151527fd7dabdd7211ade1a555a49dd80fbfba3f8db36a8a0f44b03f8",
           "anchor_quote": "DERFLEX supplies TPU fabric made by coating or laminating thermoplastic polyurethane onto polyester or nylon base fabric.",
+          "evidence_scope": "TPU coating and lamination terminology only. This reference does not verify supplier stock, free sample cutting, setup fees or finished product performance. Confirm these separately with the supplier.",
           "topic_tags": [
             "materials-tpu-pvc",
             "welding-processing",
@@ -868,7 +873,7 @@
     },
     "zhufu-logistics": {
       "packId": "zhufu-logistics",
-      "sourceSha256": "2593a857c4dfcc7ba124ac5241a2da8100e8d49863ce34597b85545f1d1ccefa",
+      "sourceSha256": "1295502eb9d86e0b728a4a40b626db4ab366a1b6219261257650349bea92e5bf",
       "displayName": "祝福国际物流 ZHUFU · 东莞→胡志明危化品海运建站 GEO 包",
       "brandName": "ZHUFU Logistics",
       "industryLabel": "跨境危化品/化工品海运货代",
@@ -1035,7 +1040,7 @@
       ],
       "zeroPiiRequired": true,
       "internalBrandLeakPattern": {
-        "source": "\\b(?:aihot|chipshow|chipshowledusa|c-?slim|c-?max|unishine|novastar|nationstar|hemao)\\b|齐普|国星|诺瓦|禾茂",
+        "source": "\\b(?:aihot|chipshow|chipshowledusa|c-?slim|c-?max|unishine|unishineled|novastar|nationstar|hemao|hemaotextiles)\\b|齐普|国星|诺瓦|禾茂",
         "flags": "i"
       },
       "registeredCmsQueryKeys": {},
@@ -1072,6 +1077,7 @@
           "http_status": 200,
           "content_sha256": "90e40b2aebbf6369cc059a51a1c42391d8cbd0576d1af6e058a8e4481db0aee9",
           "anchor_quote": "The IMDG Code was developed as an international code for the maritime transport of dangerous goods in packaged form",
+          "evidence_scope": "IMDG Code background only. This reference does not establish a forwarder’s service capability, quote or carrier acceptance. Request written confirmation for each shipment.",
           "topic_tags": [
             "hazmat-imdg",
             "corridors-sea",
@@ -1089,6 +1095,7 @@
           "http_status": 200,
           "content_sha256": "3431984fbab8d0d52ee2601ea32a13b3008d03c20590008758dfa2a9558ad0f8",
           "anchor_quote": "The IMDG Code, 2024 Edition (inc. Amendment 42-24), which came into force on 1 January 2026",
+          "evidence_scope": "IMDG Code edition and amendment dates only. This reference does not establish a forwarder’s quote or carrier acceptance; confirm both separately for each shipment.",
           "topic_tags": [
             "hazmat-imdg",
             "corridors-sea",

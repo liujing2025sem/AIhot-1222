@@ -1,24 +1,23 @@
 {
-  "schema": "studio-source-handoff/1",
+  "schema": "studio-source-handoff/2",
   "mode": "OFFLINE_SANDBOX",
-  "source_commit": "9c0d2e74d8b648b167e4de8173cb1b0f667a9569",
-  "bundleSha256": "63c921a91aa6e63a0edf1363aa823be957bb4f51a65b4b5b64eca900da9b2e5b",
-  "review": "local_browser_checked_only",
+  "bundleSha256": "e5c5d5b1f1efb2c291f65d98351c9a49fdc8e5e114475895c47e5a4a4fff3ba8",
+  "review": "AI_STUDIO_DEV_PREVIEW_VERIFIED",
   "files": [
     {
       "path": "index.html",
-      "bytes": 202394,
-      "sha256": "897d41ed1d3234d0f8688906258cdddd206f75bc59efdc9f4f3b8db24e2cd524"
+      "bytes": 211917,
+      "sha256": "af03666318b4e1304584fc32b3ace3075d6b19dbd1eeca2e029da35c2a122116"
     },
     {
       "path": "aihot-v6-studio-bundle.json",
-      "bytes": 56036,
-      "sha256": "65b9557181b70cdd327d9f471279d36398e74ea7c81f9e92d3c0fc1420b572c4"
+      "bytes": 57468,
+      "sha256": "8329bbc9deb2bc6a9646c20944807dbd41fba4a592be39c3f25600bc38075ce0"
     },
     {
       "path": "review-jobs.json",
       "bytes": 3581,
-      "sha256": "22cbb9041eb5b2565ac9ad70ea520d422a5694eff71fa02eec4137336d958d6e"
+      "sha256": "1641a64cbf5e1407091778b2720365796bb78043d3f85b2ba63286ff1b1ca01c"
     },
     {
       "path": "verified-sources.json",
@@ -27,13 +26,23 @@
     },
     {
       "path": "review.json",
-      "bytes": 5719,
-      "sha256": "3de69af4fc937cc8d2f1083713d2450d8c80ca7fe44033099b9f1e661c3ccc6b"
+      "bytes": 26629,
+      "sha256": "37b418c3208b99102d8149817f576fa43b5fe62b50f3a7359587b0f98f64e9fc"
+    },
+    {
+      "path": "poison-receipts.json",
+      "bytes": 16290,
+      "sha256": "be50f537ba1d7db83ac1ed8f93639b30c906721ff4a0aae5516e6e2c26abe531"
+    },
+    {
+      "path": "README.md",
+      "bytes": 329,
+      "sha256": "917acf65a3447472a5cc9cecc49f05519d724b24c209f18b31de7309bd669d91"
     },
     {
       "path": "00_A2A_INDEX.md",
-      "bytes": 1799,
-      "sha256": "9ee19597fec689f1e23d817acbd961aa468498219d8fe18b56853379a19f89c3"
+      "bytes": 2245,
+      "sha256": "316b80e354baedf30c224d4c113c4c7981603154986759ef7314952764aa7330"
     }
   ]
 }

@@ -1,296 +1,1056 @@
-[
-  {
-    "width": 1280,
-    "height": 800,
-    "rows": [
-      {
-        "id": "b2b-universal",
-        "width": 1280,
-        "overflow": 0,
-        "header": "B2B Universal · 建站 GEO",
-        "score": "改前 1/4 → 改后 3/4",
-        "verdict": "HOLD",
-        "leak": false,
-        "links": 0,
-        "tests": [
-          [
-            "P-09",
-            "BLOCK"
-          ]
-        ]
-      },
-      {
-        "id": "chipshow",
-        "width": 1280,
-        "overflow": 0,
-        "header": "Chipshow · 建站 GEO",
-        "score": "改前 1/4 → 改后 4/4",
-        "verdict": "PASS",
-        "leak": false,
-        "links": 4,
-        "tests": [
-          [
-            "P-01",
-            "BLOCK"
+{
+  "schema": "aihot-studio-browser-acceptance/2",
+  "environment": "Google AI Studio dev preview /admin/studio/v6",
+  "mode": "OFFLINE_SANDBOX",
+  "bundleSha256": "e5c5d5b1f1efb2c291f65d98351c9a49fdc8e5e114475895c47e5a4a4fff3ba8",
+  "htmlSha256": "af03666318b4e1304584fc32b3ace3075d6b19dbd1eeca2e029da35c2a122116",
+  "consoleErrorCount": 0,
+  "executedWindow": "2026-12-24T00:21:00+08:00 .. 2026-12-24T00:25:00+08:00",
+  "notes": [
+    "新旧原件 SHA-256 以最终开发预览的 srcdoc 字节核对。",
+    "使用已抓取的证据，未触发实时抓取或调用真实评测服务。",
+    "自填反例和恢复原文成对记录。"
+  ],
+  "viewports": [
+    {
+      "errors": [],
+      "height": 900,
+      "oldClaimVisible": false,
+      "pageOverflow": 0,
+      "rows": [
+        {
+          "clean": "HOLD",
+          "font": 14,
+          "fontValue": 14,
+          "header": "B2B Universal · 建站 GEO",
+          "id": "b2b-universal",
+          "inputChecks": [],
+          "leak": false,
+          "links": [],
+          "listVisible": false,
+          "metrics": [
+            [
+              "买家问题",
+              "应用场景",
+              "准备解决什么问题"
+            ],
+            [
+              "规格",
+              "边界条件",
+              "哪些条件必须满足"
+            ],
+            [
+              "资料",
+              "待补来源",
+              "加入可核对的一手文件"
+            ],
+            [
+              "验收",
+              "待确认",
+              "说明采购方如何验收"
+            ]
           ],
-          [
-            "P-02",
-            "BLOCK"
+          "overflow": 0,
+          "reset": "HOLD",
+          "scopeCards": true,
+          "scoped": true,
+          "score": "改前 1/4 → 改后 3/4",
+          "svgVisible": true,
+          "tests": [
+            [
+              "P-09",
+              "BLOCK"
+            ]
           ],
-          [
-            "P-03",
-            "BLOCK"
+          "width": 1213
+        },
+        {
+          "clean": "PASS",
+          "font": 14,
+          "fontValue": 14,
+          "header": "Chipshow · 建站 GEO",
+          "id": "chipshow",
+          "inputChecks": [
+            [
+              "BLOCK",
+              "PASS"
+            ],
+            [
+              "BLOCK",
+              "PASS"
+            ],
+            [
+              "BLOCK",
+              "PASS"
+            ],
+            [
+              "BLOCK",
+              "PASS"
+            ]
           ],
-          [
-            "P-04",
-            "BLOCK"
+          "leak": false,
+          "links": [
+            "https://oss.novastar.tech/uploads/2025/09/MX40-Pro-LED-Display-Controller-User-Manual-V1.5.0.pdf#page=30",
+            "https://www.novastar.tech/product/detail.html?catid=2&id=49",
+            "https://www.nationstar.com/home/content/3184",
+            "https://www.nationstar.com/nationstar/content/2041328745236709378"
           ],
-          [
-            "P-05",
-            "BLOCK"
+          "listVisible": false,
+          "metrics": [
+            [
+              "设备",
+              "MX40 Pro",
+              "先核实项目控制器型号"
+            ],
+            [
+              "工作模式",
+              "Low Latency",
+              "确认低延迟模式是否开启"
+            ],
+            [
+              "同步源",
+              "Genlock",
+              "低延迟开启时不能选择该同步源"
+            ],
+            [
+              "版本",
+              "设备固件待核",
+              "手册版本不能充当设备版本"
+            ]
           ],
-          [
-            "P-06",
-            "BLOCK"
-          ]
-        ]
-      },
-      {
-        "id": "hemao",
-        "width": 1280,
-        "overflow": 0,
-        "header": "HEMAO · 建站 GEO",
-        "score": "改前 1/4 → 改后 4/4",
-        "verdict": "PASS",
-        "leak": false,
-        "links": 1,
-        "tests": [
-          [
-            "P-07",
-            "BLOCK"
+          "overflow": 0,
+          "reset": "PASS",
+          "scopeCards": true,
+          "scoped": true,
+          "score": "改前 1/4 → 改后 4/4",
+          "svgVisible": true,
+          "tests": [
+            [
+              "P-01",
+              "BLOCK"
+            ],
+            [
+              "P-02",
+              "BLOCK"
+            ],
+            [
+              "P-03",
+              "BLOCK"
+            ],
+            [
+              "P-04",
+              "BLOCK"
+            ],
+            [
+              "P-05",
+              "BLOCK"
+            ],
+            [
+              "P-06",
+              "BLOCK"
+            ]
           ],
-          [
-            "P-10",
-            "BLOCK"
-          ]
-        ]
-      },
-      {
-        "id": "zhufu-logistics",
-        "width": 1280,
-        "overflow": 0,
-        "header": "ZHUFU Logistics · 建站 GEO",
-        "score": "改前 1/4 → 改后 4/4",
-        "verdict": "PASS",
-        "leak": false,
-        "links": 2,
-        "tests": [
-          [
-            "P-08",
-            "BLOCK"
+          "width": 1213
+        },
+        {
+          "clean": "PASS",
+          "font": 14,
+          "fontValue": 14,
+          "header": "HEMAO · 建站 GEO",
+          "id": "hemao",
+          "inputChecks": [
+            [
+              "BLOCK",
+              "PASS"
+            ]
           ],
-          [
-            "P-09",
-            "BLOCK"
-          ]
-        ]
-      }
-    ]
-  },
-  {
-    "width": 1440,
-    "height": 900,
-    "rows": [
-      {
-        "id": "b2b-universal",
-        "width": 1440,
-        "overflow": 0,
-        "header": "B2B Universal · 建站 GEO",
-        "score": "改前 1/4 → 改后 3/4",
-        "verdict": "HOLD",
-        "leak": false,
-        "links": 0,
-        "tests": [
-          [
-            "P-09",
-            "BLOCK"
-          ]
-        ]
-      },
-      {
-        "id": "chipshow",
-        "width": 1440,
-        "overflow": 0,
-        "header": "Chipshow · 建站 GEO",
-        "score": "改前 1/4 → 改后 4/4",
-        "verdict": "PASS",
-        "leak": false,
-        "links": 4,
-        "tests": [
-          [
-            "P-01",
-            "BLOCK"
+          "leak": false,
+          "links": [
+            "https://www.derflex.com/tpu-fabric.html"
           ],
-          [
-            "P-02",
-            "BLOCK"
+          "listVisible": false,
+          "metrics": [
+            [
+              "卷口",
+              "弯折",
+              "确认反复折叠后的表面状态"
+            ],
+            [
+              "袋身",
+              "表面与耐磨",
+              "确认受力面和外观样板"
+            ],
+            [
+              "底角",
+              "接缝搭接",
+              "先画明实际接触的两面"
+            ],
+            [
+              "色样",
+              "库存待核",
+              "替代色样只用来探索工艺"
+            ]
           ],
-          [
-            "P-03",
-            "BLOCK"
+          "overflow": 0,
+          "reset": "PASS",
+          "scopeCards": true,
+          "scoped": true,
+          "score": "改前 1/4 → 改后 4/4",
+          "svgVisible": true,
+          "tests": [
+            [
+              "P-07",
+              "BLOCK"
+            ],
+            [
+              "P-10",
+              "BLOCK"
+            ]
           ],
-          [
-            "P-04",
-            "BLOCK"
+          "width": 1213
+        },
+        {
+          "clean": "PASS",
+          "font": 14,
+          "fontValue": 14,
+          "header": "ZHUFU Logistics · 建站 GEO",
+          "id": "zhufu-logistics",
+          "inputChecks": [
+            [
+              "BLOCK",
+              "PASS"
+            ]
           ],
-          [
-            "P-05",
-            "BLOCK"
+          "leak": false,
+          "links": [
+            "https://www.imo.org/en/ourwork/safety/pages/dangerousgoods-default.aspx",
+            "https://www.imo.org/en/publications/pages/imdg%20code.aspx"
           ],
-          [
-            "P-06",
-            "BLOCK"
-          ]
-        ]
-      },
-      {
-        "id": "hemao",
-        "width": 1440,
-        "overflow": 0,
-        "header": "HEMAO · 建站 GEO",
-        "score": "改前 1/4 → 改后 4/4",
-        "verdict": "PASS",
-        "leak": false,
-        "links": 1,
-        "tests": [
-          [
-            "P-07",
-            "BLOCK"
+          "listVisible": false,
+          "metrics": [
+            [
+              "起运",
+              "东莞提货",
+              "明确提货与出口费用"
+            ],
+            [
+              "海运",
+              "单独列价",
+              "按币种和报价有效期核对"
+            ],
+            [
+              "目的地",
+              "胡志明市",
+              "明确清关与派送责任"
+            ],
+            [
+              "承运条件",
+              "书面确认",
+              "货物分类与接载条件由专业人员复核"
+            ]
           ],
-          [
-            "P-10",
-            "BLOCK"
-          ]
-        ]
-      },
-      {
-        "id": "zhufu-logistics",
-        "width": 1440,
-        "overflow": 0,
-        "header": "ZHUFU Logistics · 建站 GEO",
-        "score": "改前 1/4 → 改后 4/4",
-        "verdict": "PASS",
-        "leak": false,
-        "links": 2,
-        "tests": [
-          [
-            "P-08",
-            "BLOCK"
+          "overflow": 0,
+          "reset": "PASS",
+          "scopeCards": true,
+          "scoped": true,
+          "score": "改前 1/4 → 改后 4/4",
+          "svgVisible": true,
+          "tests": [
+            [
+              "P-08",
+              "BLOCK"
+            ],
+            [
+              "P-09",
+              "BLOCK"
+            ]
           ],
-          [
-            "P-09",
-            "BLOCK"
-          ]
-        ]
-      }
-    ]
-  },
-  {
-    "width": 390,
-    "height": 844,
-    "rows": [
-      {
-        "id": "b2b-universal",
-        "width": 390,
-        "overflow": 0,
-        "header": "B2B Universal · 建站 GEO",
-        "score": "改前 1/4 → 改后 3/4",
-        "verdict": "HOLD",
-        "leak": false,
-        "links": 0,
-        "tests": [
-          [
-            "P-09",
-            "BLOCK"
-          ]
-        ]
-      },
-      {
-        "id": "chipshow",
-        "width": 390,
-        "overflow": 0,
-        "header": "Chipshow · 建站 GEO",
-        "score": "改前 1/4 → 改后 4/4",
-        "verdict": "PASS",
-        "leak": false,
-        "links": 4,
-        "tests": [
-          [
-            "P-01",
-            "BLOCK"
+          "width": 1213
+        }
+      ],
+      "sha256": "af03666318b4e1304584fc32b3ace3075d6b19dbd1eeca2e029da35c2a122116",
+      "standalone": true,
+      "width": 1440
+    },
+    {
+      "errors": [],
+      "height": 844,
+      "oldClaimVisible": false,
+      "pageOverflow": 0,
+      "rows": [
+        {
+          "clean": "HOLD",
+          "font": 15,
+          "fontValue": 18,
+          "header": "B2B Universal · 建站 GEO",
+          "id": "b2b-universal",
+          "inputChecks": [],
+          "leak": false,
+          "links": [],
+          "listVisible": true,
+          "metrics": [
+            [
+              "买家问题",
+              "应用场景",
+              "准备解决什么问题"
+            ],
+            [
+              "规格",
+              "边界条件",
+              "哪些条件必须满足"
+            ],
+            [
+              "资料",
+              "待补来源",
+              "加入可核对的一手文件"
+            ],
+            [
+              "验收",
+              "待确认",
+              "说明采购方如何验收"
+            ]
           ],
-          [
-            "P-02",
-            "BLOCK"
+          "overflow": 0,
+          "reset": "HOLD",
+          "scopeCards": true,
+          "scoped": true,
+          "score": "改前 1/4 → 改后 3/4",
+          "svgVisible": false,
+          "tests": [
+            [
+              "P-09",
+              "BLOCK"
+            ]
           ],
-          [
-            "P-03",
-            "BLOCK"
+          "width": 375
+        },
+        {
+          "clean": "PASS",
+          "font": 15,
+          "fontValue": 18,
+          "header": "Chipshow · 建站 GEO",
+          "id": "chipshow",
+          "inputChecks": [
+            [
+              "BLOCK",
+              "PASS"
+            ],
+            [
+              "BLOCK",
+              "PASS"
+            ],
+            [
+              "BLOCK",
+              "PASS"
+            ],
+            [
+              "BLOCK",
+              "PASS"
+            ]
           ],
-          [
-            "P-04",
-            "BLOCK"
+          "leak": false,
+          "links": [
+            "https://oss.novastar.tech/uploads/2025/09/MX40-Pro-LED-Display-Controller-User-Manual-V1.5.0.pdf#page=30",
+            "https://www.novastar.tech/product/detail.html?catid=2&id=49",
+            "https://www.nationstar.com/home/content/3184",
+            "https://www.nationstar.com/nationstar/content/2041328745236709378"
           ],
-          [
-            "P-05",
-            "BLOCK"
+          "listVisible": true,
+          "metrics": [
+            [
+              "设备",
+              "MX40 Pro",
+              "先核实项目控制器型号"
+            ],
+            [
+              "工作模式",
+              "Low Latency",
+              "确认低延迟模式是否开启"
+            ],
+            [
+              "同步源",
+              "Genlock",
+              "低延迟开启时不能选择该同步源"
+            ],
+            [
+              "版本",
+              "设备固件待核",
+              "手册版本不能充当设备版本"
+            ]
           ],
-          [
-            "P-06",
-            "BLOCK"
-          ]
-        ]
-      },
-      {
-        "id": "hemao",
-        "width": 390,
-        "overflow": 0,
-        "header": "HEMAO · 建站 GEO",
-        "score": "改前 1/4 → 改后 4/4",
-        "verdict": "PASS",
-        "leak": false,
-        "links": 1,
-        "tests": [
-          [
-            "P-07",
-            "BLOCK"
+          "overflow": 0,
+          "reset": "PASS",
+          "scopeCards": true,
+          "scoped": true,
+          "score": "改前 1/4 → 改后 4/4",
+          "svgVisible": false,
+          "tests": [
+            [
+              "P-01",
+              "BLOCK"
+            ],
+            [
+              "P-02",
+              "BLOCK"
+            ],
+            [
+              "P-03",
+              "BLOCK"
+            ],
+            [
+              "P-04",
+              "BLOCK"
+            ],
+            [
+              "P-05",
+              "BLOCK"
+            ],
+            [
+              "P-06",
+              "BLOCK"
+            ]
           ],
-          [
-            "P-10",
-            "BLOCK"
-          ]
-        ]
-      },
-      {
-        "id": "zhufu-logistics",
-        "width": 390,
-        "overflow": 0,
-        "header": "ZHUFU Logistics · 建站 GEO",
-        "score": "改前 1/4 → 改后 4/4",
-        "verdict": "PASS",
-        "leak": false,
-        "links": 2,
-        "tests": [
-          [
-            "P-08",
-            "BLOCK"
+          "width": 375
+        },
+        {
+          "clean": "PASS",
+          "font": 15,
+          "fontValue": 18,
+          "header": "HEMAO · 建站 GEO",
+          "id": "hemao",
+          "inputChecks": [
+            [
+              "BLOCK",
+              "PASS"
+            ]
           ],
-          [
-            "P-09",
-            "BLOCK"
-          ]
-        ]
-      }
-    ]
-  }
-]
+          "leak": false,
+          "links": [
+            "https://www.derflex.com/tpu-fabric.html"
+          ],
+          "listVisible": true,
+          "metrics": [
+            [
+              "卷口",
+              "弯折",
+              "确认反复折叠后的表面状态"
+            ],
+            [
+              "袋身",
+              "表面与耐磨",
+              "确认受力面和外观样板"
+            ],
+            [
+              "底角",
+              "接缝搭接",
+              "先画明实际接触的两面"
+            ],
+            [
+              "色样",
+              "库存待核",
+              "替代色样只用来探索工艺"
+            ]
+          ],
+          "overflow": 0,
+          "reset": "PASS",
+          "scopeCards": true,
+          "scoped": true,
+          "score": "改前 1/4 → 改后 4/4",
+          "svgVisible": false,
+          "tests": [
+            [
+              "P-07",
+              "BLOCK"
+            ],
+            [
+              "P-10",
+              "BLOCK"
+            ]
+          ],
+          "width": 375
+        },
+        {
+          "clean": "PASS",
+          "font": 15,
+          "fontValue": 18,
+          "header": "ZHUFU Logistics · 建站 GEO",
+          "id": "zhufu-logistics",
+          "inputChecks": [
+            [
+              "BLOCK",
+              "PASS"
+            ]
+          ],
+          "leak": false,
+          "links": [
+            "https://www.imo.org/en/ourwork/safety/pages/dangerousgoods-default.aspx",
+            "https://www.imo.org/en/publications/pages/imdg%20code.aspx"
+          ],
+          "listVisible": true,
+          "metrics": [
+            [
+              "起运",
+              "东莞提货",
+              "明确提货与出口费用"
+            ],
+            [
+              "海运",
+              "单独列价",
+              "按币种和报价有效期核对"
+            ],
+            [
+              "目的地",
+              "胡志明市",
+              "明确清关与派送责任"
+            ],
+            [
+              "承运条件",
+              "书面确认",
+              "货物分类与接载条件由专业人员复核"
+            ]
+          ],
+          "overflow": 0,
+          "reset": "PASS",
+          "scopeCards": true,
+          "scoped": true,
+          "score": "改前 1/4 → 改后 4/4",
+          "svgVisible": false,
+          "tests": [
+            [
+              "P-08",
+              "BLOCK"
+            ],
+            [
+              "P-09",
+              "BLOCK"
+            ]
+          ],
+          "width": 375
+        }
+      ],
+      "sha256": "af03666318b4e1304584fc32b3ace3075d6b19dbd1eeca2e029da35c2a122116",
+      "standalone": true,
+      "width": 390
+    },
+    {
+      "errors": [],
+      "height": 680,
+      "oldClaimVisible": false,
+      "pageOverflow": 0,
+      "rows": [
+        {
+          "clean": "HOLD",
+          "font": 15,
+          "fontValue": 18,
+          "header": "B2B Universal · 建站 GEO",
+          "id": "b2b-universal",
+          "inputChecks": [],
+          "leak": false,
+          "links": [],
+          "listVisible": true,
+          "metrics": [
+            [
+              "买家问题",
+              "应用场景",
+              "准备解决什么问题"
+            ],
+            [
+              "规格",
+              "边界条件",
+              "哪些条件必须满足"
+            ],
+            [
+              "资料",
+              "待补来源",
+              "加入可核对的一手文件"
+            ],
+            [
+              "验收",
+              "待确认",
+              "说明采购方如何验收"
+            ]
+          ],
+          "overflow": 0,
+          "reset": "HOLD",
+          "scopeCards": true,
+          "scoped": true,
+          "score": "改前 1/4 → 改后 3/4",
+          "svgVisible": false,
+          "tests": [
+            [
+              "P-09",
+              "BLOCK"
+            ]
+          ],
+          "width": 305
+        },
+        {
+          "clean": "PASS",
+          "font": 15,
+          "fontValue": 18,
+          "header": "Chipshow · 建站 GEO",
+          "id": "chipshow",
+          "inputChecks": [
+            [
+              "BLOCK",
+              "PASS"
+            ],
+            [
+              "BLOCK",
+              "PASS"
+            ],
+            [
+              "BLOCK",
+              "PASS"
+            ],
+            [
+              "BLOCK",
+              "PASS"
+            ]
+          ],
+          "leak": false,
+          "links": [
+            "https://oss.novastar.tech/uploads/2025/09/MX40-Pro-LED-Display-Controller-User-Manual-V1.5.0.pdf#page=30",
+            "https://www.novastar.tech/product/detail.html?catid=2&id=49",
+            "https://www.nationstar.com/home/content/3184",
+            "https://www.nationstar.com/nationstar/content/2041328745236709378"
+          ],
+          "listVisible": true,
+          "metrics": [
+            [
+              "设备",
+              "MX40 Pro",
+              "先核实项目控制器型号"
+            ],
+            [
+              "工作模式",
+              "Low Latency",
+              "确认低延迟模式是否开启"
+            ],
+            [
+              "同步源",
+              "Genlock",
+              "低延迟开启时不能选择该同步源"
+            ],
+            [
+              "版本",
+              "设备固件待核",
+              "手册版本不能充当设备版本"
+            ]
+          ],
+          "overflow": 0,
+          "reset": "PASS",
+          "scopeCards": true,
+          "scoped": true,
+          "score": "改前 1/4 → 改后 4/4",
+          "svgVisible": false,
+          "tests": [
+            [
+              "P-01",
+              "BLOCK"
+            ],
+            [
+              "P-02",
+              "BLOCK"
+            ],
+            [
+              "P-03",
+              "BLOCK"
+            ],
+            [
+              "P-04",
+              "BLOCK"
+            ],
+            [
+              "P-05",
+              "BLOCK"
+            ],
+            [
+              "P-06",
+              "BLOCK"
+            ]
+          ],
+          "width": 305
+        },
+        {
+          "clean": "PASS",
+          "font": 15,
+          "fontValue": 18,
+          "header": "HEMAO · 建站 GEO",
+          "id": "hemao",
+          "inputChecks": [
+            [
+              "BLOCK",
+              "PASS"
+            ]
+          ],
+          "leak": false,
+          "links": [
+            "https://www.derflex.com/tpu-fabric.html"
+          ],
+          "listVisible": true,
+          "metrics": [
+            [
+              "卷口",
+              "弯折",
+              "确认反复折叠后的表面状态"
+            ],
+            [
+              "袋身",
+              "表面与耐磨",
+              "确认受力面和外观样板"
+            ],
+            [
+              "底角",
+              "接缝搭接",
+              "先画明实际接触的两面"
+            ],
+            [
+              "色样",
+              "库存待核",
+              "替代色样只用来探索工艺"
+            ]
+          ],
+          "overflow": 0,
+          "reset": "PASS",
+          "scopeCards": true,
+          "scoped": true,
+          "score": "改前 1/4 → 改后 4/4",
+          "svgVisible": false,
+          "tests": [
+            [
+              "P-07",
+              "BLOCK"
+            ],
+            [
+              "P-10",
+              "BLOCK"
+            ]
+          ],
+          "width": 305
+        },
+        {
+          "clean": "PASS",
+          "font": 15,
+          "fontValue": 18,
+          "header": "ZHUFU Logistics · 建站 GEO",
+          "id": "zhufu-logistics",
+          "inputChecks": [
+            [
+              "BLOCK",
+              "PASS"
+            ]
+          ],
+          "leak": false,
+          "links": [
+            "https://www.imo.org/en/ourwork/safety/pages/dangerousgoods-default.aspx",
+            "https://www.imo.org/en/publications/pages/imdg%20code.aspx"
+          ],
+          "listVisible": true,
+          "metrics": [
+            [
+              "起运",
+              "东莞提货",
+              "明确提货与出口费用"
+            ],
+            [
+              "海运",
+              "单独列价",
+              "按币种和报价有效期核对"
+            ],
+            [
+              "目的地",
+              "胡志明市",
+              "明确清关与派送责任"
+            ],
+            [
+              "承运条件",
+              "书面确认",
+              "货物分类与接载条件由专业人员复核"
+            ]
+          ],
+          "overflow": 0,
+          "reset": "PASS",
+          "scopeCards": true,
+          "scoped": true,
+          "score": "改前 1/4 → 改后 4/4",
+          "svgVisible": false,
+          "tests": [
+            [
+              "P-08",
+              "BLOCK"
+            ],
+            [
+              "P-09",
+              "BLOCK"
+            ]
+          ],
+          "width": 305
+        }
+      ],
+      "sha256": "af03666318b4e1304584fc32b3ace3075d6b19dbd1eeca2e029da35c2a122116",
+      "standalone": true,
+      "width": 320
+    },
+    {
+      "errors": [],
+      "height": 800,
+      "oldClaimVisible": false,
+      "pageOverflow": 0,
+      "rows": [
+        {
+          "clean": "HOLD",
+          "font": 14,
+          "fontValue": 14,
+          "header": "B2B Universal · 建站 GEO",
+          "id": "b2b-universal",
+          "inputChecks": [],
+          "leak": false,
+          "links": [],
+          "listVisible": false,
+          "metrics": [
+            [
+              "买家问题",
+              "应用场景",
+              "准备解决什么问题"
+            ],
+            [
+              "规格",
+              "边界条件",
+              "哪些条件必须满足"
+            ],
+            [
+              "资料",
+              "待补来源",
+              "加入可核对的一手文件"
+            ],
+            [
+              "验收",
+              "待确认",
+              "说明采购方如何验收"
+            ]
+          ],
+          "overflow": 0,
+          "reset": "HOLD",
+          "scopeCards": true,
+          "scoped": true,
+          "score": "改前 1/4 → 改后 3/4",
+          "svgVisible": true,
+          "tests": [
+            [
+              "P-09",
+              "BLOCK"
+            ]
+          ],
+          "width": 1053
+        },
+        {
+          "clean": "PASS",
+          "font": 14,
+          "fontValue": 14,
+          "header": "Chipshow · 建站 GEO",
+          "id": "chipshow",
+          "inputChecks": [
+            [
+              "BLOCK",
+              "PASS"
+            ],
+            [
+              "BLOCK",
+              "PASS"
+            ],
+            [
+              "BLOCK",
+              "PASS"
+            ],
+            [
+              "BLOCK",
+              "PASS"
+            ]
+          ],
+          "leak": false,
+          "links": [
+            "https://oss.novastar.tech/uploads/2025/09/MX40-Pro-LED-Display-Controller-User-Manual-V1.5.0.pdf#page=30",
+            "https://www.novastar.tech/product/detail.html?catid=2&id=49",
+            "https://www.nationstar.com/home/content/3184",
+            "https://www.nationstar.com/nationstar/content/2041328745236709378"
+          ],
+          "listVisible": false,
+          "metrics": [
+            [
+              "设备",
+              "MX40 Pro",
+              "先核实项目控制器型号"
+            ],
+            [
+              "工作模式",
+              "Low Latency",
+              "确认低延迟模式是否开启"
+            ],
+            [
+              "同步源",
+              "Genlock",
+              "低延迟开启时不能选择该同步源"
+            ],
+            [
+              "版本",
+              "设备固件待核",
+              "手册版本不能充当设备版本"
+            ]
+          ],
+          "overflow": 0,
+          "reset": "PASS",
+          "scopeCards": true,
+          "scoped": true,
+          "score": "改前 1/4 → 改后 4/4",
+          "svgVisible": true,
+          "tests": [
+            [
+              "P-01",
+              "BLOCK"
+            ],
+            [
+              "P-02",
+              "BLOCK"
+            ],
+            [
+              "P-03",
+              "BLOCK"
+            ],
+            [
+              "P-04",
+              "BLOCK"
+            ],
+            [
+              "P-05",
+              "BLOCK"
+            ],
+            [
+              "P-06",
+              "BLOCK"
+            ]
+          ],
+          "width": 1053
+        },
+        {
+          "clean": "PASS",
+          "font": 14,
+          "fontValue": 14,
+          "header": "HEMAO · 建站 GEO",
+          "id": "hemao",
+          "inputChecks": [
+            [
+              "BLOCK",
+              "PASS"
+            ]
+          ],
+          "leak": false,
+          "links": [
+            "https://www.derflex.com/tpu-fabric.html"
+          ],
+          "listVisible": false,
+          "metrics": [
+            [
+              "卷口",
+              "弯折",
+              "确认反复折叠后的表面状态"
+            ],
+            [
+              "袋身",
+              "表面与耐磨",
+              "确认受力面和外观样板"
+            ],
+            [
+              "底角",
+              "接缝搭接",
+              "先画明实际接触的两面"
+            ],
+            [
+              "色样",
+              "库存待核",
+              "替代色样只用来探索工艺"
+            ]
+          ],
+          "overflow": 0,
+          "reset": "PASS",
+          "scopeCards": true,
+          "scoped": true,
+          "score": "改前 1/4 → 改后 4/4",
+          "svgVisible": true,
+          "tests": [
+            [
+              "P-07",
+              "BLOCK"
+            ],
+            [
+              "P-10",
+              "BLOCK"
+            ]
+          ],
+          "width": 1053
+        },
+        {
+          "clean": "PASS",
+          "font": 14,
+          "fontValue": 14,
+          "header": "ZHUFU Logistics · 建站 GEO",
+          "id": "zhufu-logistics",
+          "inputChecks": [
+            [
+              "BLOCK",
+              "PASS"
+            ]
+          ],
+          "leak": false,
+          "links": [
+            "https://www.imo.org/en/ourwork/safety/pages/dangerousgoods-default.aspx",
+            "https://www.imo.org/en/publications/pages/imdg%20code.aspx"
+          ],
+          "listVisible": false,
+          "metrics": [
+            [
+              "起运",
+              "东莞提货",
+              "明确提货与出口费用"
+            ],
+            [
+              "海运",
+              "单独列价",
+              "按币种和报价有效期核对"
+            ],
+            [
+              "目的地",
+              "胡志明市",
+              "明确清关与派送责任"
+            ],
+            [
+              "承运条件",
+              "书面确认",
+              "货物分类与接载条件由专业人员复核"
+            ]
+          ],
+          "overflow": 0,
+          "reset": "PASS",
+          "scopeCards": true,
+          "scoped": true,
+          "score": "改前 1/4 → 改后 4/4",
+          "svgVisible": true,
+          "tests": [
+            [
+              "P-08",
+              "BLOCK"
+            ],
+            [
+              "P-09",
+              "BLOCK"
+            ]
+          ],
+          "width": 1053
+        }
+      ],
+      "sha256": "af03666318b4e1304584fc32b3ace3075d6b19dbd1eeca2e029da35c2a122116",
+      "standalone": true,
+      "width": 1280
+    }
+  ]
+}
