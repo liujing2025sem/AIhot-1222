@@ -3,14 +3,14 @@
   "environment": "Google AI Studio dev preview /admin/studio/v6",
   "mode": "OFFLINE_SANDBOX",
   "bundleSha256": "e5c5d5b1f1efb2c291f65d98351c9a49fdc8e5e114475895c47e5a4a4fff3ba8",
-  "htmlSha256": "adb56d16f82272b2091173cfe808e3f6cbb506ff4c6f304f16ec1d71a0c93f7b",
+  "htmlSha256": "20297e6c18b71b4c72d06866ad324ec15c777e55f35c675377ca805cd401d3e6",
   "consoleErrorCount": 0,
-  "executedWindow": "2026-12-23 18:39:06 UTC .. 2026-12-23 18:41:51 UTC",
+  "executedWindow": "2026-12-23 19:20:26 UTC .. 2026-12-23 19:23:20 UTC",
   "notes": [
-    "此回执对应开发预览内嵌 HTML。已核对预览实际字节与主仓导出。",
-    "各行业只显示自己的问题与证据。通用包缺证据，保留待补状态。",
-    "桌面显示指标图，手机显示指标表。每个宽度操作 10 个不同编号的反例，跨包共 11 个入口。另临时输入 7 条无依据的声明，并验证恢复。",
-    "四个宽度实测时页面可用。编辑器后续返回登录页，未获取最终对话回件。未部署。"
+    "Google AI Studio 开发预览与主仓导出文件逐字节一致。受限于开发会话有效期，后续可使用同版离线 HTML。",
+    "桌面显示指标图，手机显示指标表。各屏宽核对 10 个独立反例编号及 11 个初始入口，另临时输入 8 项无依据内容并恢复。",
+    "核验覆盖英文比较句的后置型号、连续中文来源链接、版本归属、规格与单位。多个链接均单独处理。",
+    "采集与真实发布服务未接入演练。通用行业缺证据，正常保持待补。"
   ],
   "viewports": [
     {
@@ -72,6 +72,10 @@
           "header": "Chipshow · 建站 GEO",
           "id": "chipshow",
           "inputChecks": [
+            [
+              "BLOCK",
+              "PASS"
+            ],
             [
               "BLOCK",
               "PASS"
@@ -273,7 +277,7 @@
           "width": 1213
         }
       ],
-      "sha256": "adb56d16f82272b2091173cfe808e3f6cbb506ff4c6f304f16ec1d71a0c93f7b",
+      "sha256": "20297e6c18b71b4c72d06866ad324ec15c777e55f35c675377ca805cd401d3e6",
       "standalone": true,
       "width": 1440
     },
@@ -355,6 +359,10 @@
             [
               "BLOCK",
               "PASS"
+            ],
+            [
+              "BLOCK",
+              "PASS"
             ]
           ],
           "leak": false,
@@ -537,7 +545,7 @@
           "width": 375
         }
       ],
-      "sha256": "adb56d16f82272b2091173cfe808e3f6cbb506ff4c6f304f16ec1d71a0c93f7b",
+      "sha256": "20297e6c18b71b4c72d06866ad324ec15c777e55f35c675377ca805cd401d3e6",
       "standalone": true,
       "width": 390
     },
@@ -619,6 +627,10 @@
             [
               "BLOCK",
               "PASS"
+            ],
+            [
+              "BLOCK",
+              "PASS"
             ]
           ],
           "leak": false,
@@ -801,7 +813,7 @@
           "width": 305
         }
       ],
-      "sha256": "adb56d16f82272b2091173cfe808e3f6cbb506ff4c6f304f16ec1d71a0c93f7b",
+      "sha256": "20297e6c18b71b4c72d06866ad324ec15c777e55f35c675377ca805cd401d3e6",
       "standalone": true,
       "width": 320
     },
@@ -883,6 +895,10 @@
             [
               "BLOCK",
               "PASS"
+            ],
+            [
+              "BLOCK",
+              "PASS"
             ]
           ],
           "leak": false,
@@ -1065,9 +1081,18 @@
           "width": 1053
         }
       ],
-      "sha256": "adb56d16f82272b2091173cfe808e3f6cbb506ff4c6f304f16ec1d71a0c93f7b",
+      "sha256": "20297e6c18b71b4c72d06866ad324ec15c777e55f35c675377ca805cd401d3e6",
       "standalone": true,
       "width": 1280
     }
-  ]
+  ],
+  "appReview": {
+    "assistant": "Gemini Neon in AI Studio",
+    "mode": "application code and preview",
+    "finalResponseReceived": true,
+    "htmlLength": 212764,
+    "applicationTests": 10,
+    "verifiedBy": "Live embedded bytes plus independent interaction checks",
+    "noPublicDeployment": true
+  }
 }
